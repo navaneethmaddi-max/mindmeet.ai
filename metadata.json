@@ -1,0 +1,6 @@
+{
+  "name": "MEETMIND AI",
+  "description": "AI-powered meeting summarization, speaker identification, and smart task management system supporting English, Telugu, and mixed-language transcripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
